@@ -50,6 +50,11 @@
             background-color: #0b7dda;
         }
     </style>
+    <script>
+        window.onload = function() {
+            window.print();
+        };
+    </script>
 </head>
 <body>
     <h1>Daftar Mahasiswa</h1>
@@ -71,6 +76,5 @@
             <?php endforeach; ?>
         </tbody>
     </table>
-    <button onclick="window.print()">Cetak</button>
 </body>
 </html>
